@@ -1,0 +1,45 @@
+<!DOCTYPE html> <!-- Объявление типа документа HTML5 -->
+<html lang="ru"> <!-- Корневой элемент с указанием языка -->
+<head> <!-- Секция метаданных -->
+    <meta charset="UTF-8"> <!-- Кодировка символов -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Адаптивность для мобильных -->
+    <title>Simple Notes</title> <!-- Заголовок вкладки браузера -->
+    <link rel="stylesheet" href="style.css"> <!-- Подключение CSS файла -->
+</head>
+<body> <!-- Тело документа -->
+    <div class="main-wrapper"> <!-- Главный контейнер приложения -->
+        <div class="side-panel"> <!-- Боковая панель с меню -->
+            <div class="panel-title">Заметки</div> <!-- Заголовок приложения -->
+            <button class="new-note-btn" id="createNoteBtn">Новая заметка</button> <!-- Кнопка создания заметки -->
+            <h2>Категории</h2> <!-- Заголовок раздела категорий -->
+            <ul class="categories-menu" id="categoriesMenu"> <!-- Список категорий -->
+                <!-- Категории добавляются через JS -->
+            </ul>
+        </div>
+        <div class="content-panel"> <!-- Основная область с контентом -->
+            <div class="search-box"> <!-- Контейнер поиска -->
+                <input type="text" class="search-input" id="searchField" placeholder="Поиск..."> <!-- Поле ввода поиска -->
+                <button class="search-icon" id="searchButton"></button> <!-- Кнопка поиска -->
+            </div>
+            <div class="notes-list" id="notesList"> <!-- Контейнер для списка заметок -->
+                <!-- Заметки добавляются через JS -->
+            </div>
+        </div>
+    </div>
+
+    <div class="popup-overlay" id="popupOverlay"> <!-- Фон модального окна -->
+        <div class="edit-window"> <!-- Окно редактирования -->
+            <button class="close-popup" id="closePopup">x</button> <!-- Кнопка закрытия -->
+            <form class="edit-form" id="editForm"> <!-- Форма редактирования -->
+                <input type="text" id="titleInput" placeholder="Заголовок"> <!-- Поле ввода заголовка -->
+                <select name="categorySelect" id="categorySelect"> <!-- Выбор категории -->
+                    <!-- Опции добавляются через JS -->
+                </select>
+                <button class="save-btn" id="saveButton">Сохранить</button> <!-- Кнопка сохранения -->
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script> <!-- Подключение JavaScript файла -->
+</body>
+</html>
